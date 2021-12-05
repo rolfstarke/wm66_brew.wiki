@@ -2,7 +2,7 @@
 
 tmux new -s [name]
 
-prefix = ctrl + b
+prefix = ctrl + b  
 prefic + c = new window
 prefix + [number] = window[number]
 prefix + % = split screen
