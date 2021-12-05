@@ -1,8 +1,8 @@
 
 
-tmux new -s [name] 
-prefix = ctrl + b 
-prefic + c = new window 
+tmux new -s [name]  
+prefix = ctrl + b  
+prefic + c = new window  
 prefix + [number] = window[number] 
 prefix + % = split screen 
 prefix + left = switch to left pane 
