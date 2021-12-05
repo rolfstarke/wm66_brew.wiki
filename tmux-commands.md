@@ -1,6 +1,7 @@
 
 
 tmux new -s [name]
+
 prefix = ctrl + b
 prefic + c = new window
 prefix + [number] = window[number]
