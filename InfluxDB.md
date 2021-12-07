@@ -1,0 +1,1 @@
+In der InfluxDB werden unsere Braudaten über Zeit gespeichert. Im Moment ist dies die Temperatur bei jedem Brauvorgang. Für die InfluxDB muss auf dem Raspberry Pi zunächst das Repository xyz installiert werden. Um im Python-Skript in die Datenbank zu schreiben müssen folgende Dinge über pip installierst werden: 123, abc
