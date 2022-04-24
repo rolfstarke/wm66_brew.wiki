@@ -1,0 +1,2 @@
+The heating element draws 2kW of power. El. Resistance is ap. 26 Ohms. Heating element of WM600 is compatible.
+https://hatec-altenburg.de/ersatzteile/waschma.-geschirrspueler/et-wm600/712/heizelement-174637-wm-600-2000w-heizung
